@@ -1,0 +1,68 @@
+{
+  "aliases": {
+    "coffee cup": "mug",
+    "cup": "mug",
+    "coffee mug": "mug",
+    "books": "book",
+    "stack of books": "book",
+    "potted plant": "plant",
+    "houseplant": "plant",
+    "computer monitor": "monitor",
+    "couch": "sofa",
+    "wall clock": "clock",
+    "floor lamp": "lamp",
+    "glass bottle": "bottle",
+    "laptop computer": "laptop",
+    "water bottle": "bottle"
+  },
+  "samples": {
+    "01-desk.png": [
+      "laptop",
+      "mug"
+    ],
+    "02-desk.jpg": [
+      "monitor",
+      "book",
+      "plant"
+    ],
+    "03-living.png": [
+      "sofa",
+      "lamp"
+    ],
+    "04-living.jpg": [
+      "plant",
+      "sofa",
+      "clock"
+    ],
+    "05-kitchen.png": [
+      "bottle",
+      "apple",
+      "mug"
+    ],
+    "06-kitchen.jpg": [
+      "bowl",
+      "bottle"
+    ],
+    "07-mixed.png": [
+      "book",
+      "mug",
+      "plant",
+      "clock"
+    ],
+    "08-mixed.jpg": [
+      "lamp",
+      "laptop",
+      "apple",
+      "bottle"
+    ],
+    "09-occlusion.png": [
+      "bottle",
+      "mug"
+    ],
+    "10-low-light.jpg": [
+      "lamp",
+      "book",
+      "apple"
+    ]
+  }
+}

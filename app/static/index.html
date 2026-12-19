@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VisionExtract AI · Image to JSON</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <header><nav>
+    <strong><svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#106754"/><path d="M8 15V9h6m8 0h6v6m0 6v6h-6m-8 0H8v-6" fill="none" stroke="white" stroke-width="2.3"/><circle cx="18" cy="18" r="5" fill="#c2f688"/></svg>VisionExtract <b>AI</b></strong>
+    <a href="/docs">API docs ↗</a>
+  </nav></header>
+  <main>
+    <div class="eyebrow">IMAGE TO JSON</div>
+    <h1>What’s in your image?</h1>
+    <p>Extract a list of objects from one image. Each category appears once.</p>
+    <section>
+      <article>
+        <h2>Input image <button id="change" hidden>Change image</button></h2>
+        <input type="file" id="file" accept="image/jpeg,image/png" hidden>
+        <button id="drop">
+          <img id="preview" alt="Selected image" hidden>
+          <span id="preview-error" hidden>Preview unavailable<small>Choose another JPEG or PNG.</small></span>
+          <span id="hint"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="6" width="40" height="36" rx="6"/><circle cx="16" cy="17" r="4"/><path d="M5 35l10-9 7 6 10-12 12 13"/></svg>
+            Drop an image or <u>browse files</u><small>JPEG or PNG · 10 MiB max · 20 MP max</small></span>
+        </button>
+        <div id="filename">No file selected</div>
+        <button id="run" disabled>Analyze image <span>→</span></button>
+      </article>
+      <article class="output">
+        <h2>JSON response <button id="copy" disabled>Copy JSON</button></h2>
+        <pre id="result" aria-live="polite">Your results will appear here.</pre>
+        <div id="status" role="status">Waiting for an image</div>
+      </article>
+    </section>
+    <footer>
+      <div>Model<strong id="model">—</strong></div>
+      <div>Latency<strong id="latency">—</strong></div>
+      <div>Request cost<strong id="cost">—</strong></div>
+    </footer>
+    <p class="notice">Analysis sends the image to the configured API and model provider. Use only non-sensitive images you have permission to share.</p>
+  </main>
+</body>
+</html>
