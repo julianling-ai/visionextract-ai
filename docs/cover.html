@@ -1,0 +1,30 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>VisionExtract AI · Portfolio</title>
+<style>
+*{box-sizing:border-box}body{margin:0;width:1000px;height:750px;padding:48px 55px;background:#f5f6ee;color:#102f2c;font-family:Arial,sans-serif}
+header,footer,section,.bar,header div{display:flex;align-items:center;justify-content:space-between}
+header{font-size:26px;font-weight:bold;letter-spacing:-1px}header b{color:#11745c;margin-left:6px}svg{width:39px;margin-right:12px}small{font:600 17px Menlo,monospace;letter-spacing:1px;color:#13634e}
+h1{font-size:74px;letter-spacing:-4.1px;margin:31px 0 6px;line-height:1.08}
+p{margin:0 0 31px;font-size:33px;color:#157159;letter-spacing:-1px}
+section{position:relative;background:#112f2d;border-radius:21px;overflow:hidden}
+img{width:464px;height:348px;display:block}
+article{width:426px;height:348px;padding:25px 32px 0 43px;color:#edf5f0}
+.bar{font:16px Menlo,monospace;padding-bottom:14px;border-bottom:1px solid #395955}
+.bar b{color:#cbf591}pre{font:20px/1.46 Menlo,monospace;margin:14px 0}i{font-style:normal;color:#91decf}em{font-style:normal;color:#cef896}
+.arrow{display:grid;place-items:center;position:absolute;left:432px;top:142px;border-radius:50%;width:64px;height:64px;background:#c4f284;color:#133631;box-shadow:0 2px 16px #102f2c40}
+.arrow svg{margin:0;width:35px}
+footer{margin-top:27px;font:14px Arial;color:#4b655f}strong{font-size:20px;color:#133631}
+</style>
+<header><div><svg viewBox="0 0 36 36"><rect width="36" height="36" rx="10" fill="#106754"/><path d="M8 15V9h6m8 0h6v6M8 21v6h6m8 0h6v-6" fill="none" stroke="white" stroke-width="2.3"/><circle cx="18" cy="18" r="5" fill="#c2f688"/></svg>VisionExtract <b>AI</b></div><small>PYTHON &nbsp; / &nbsp; FASTAPI</small></header>
+<h1>AI Image Recognition</h1><p>From a single photo to structured JSON</p>
+<section><img src="../samples/photos/07-supermarket.jpg" alt="Supermarket shelf by David Villa">
+<div class="arrow"><svg viewBox="0 0 32 32" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"><path d="M4 16h23M17 6l10 10-10 10"/></svg></div>
+<article><div class="bar">POST /analyze <b>200 OK</b></div><pre>{
+  <i>"objects"</i>: [
+    {<i>"name"</i>: <em>"shelf"</em>},
+    {<i>"name"</i>: <em>"bottle"</em>},
+    {<i>"name"</i>: <em>"box"</em>},
+    {<i>"name"</i>: <em>"bag"</em>}
+  ]
+}</pre></article></section>
+<footer><strong>Object extraction API</strong>Photo by David Villa · Wikimedia Commons · CC BY 2.0</footer>
+</html>
